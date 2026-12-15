@@ -1,0 +1,38 @@
+# id: dbe4e34e-d32b-4f7a-9e17-3c40c8b1b8d9
+# pipeline_type: WORKSPACE
+# name: dab_pipeline
+# libraries:
+#   - glob:
+#       include: ../../src/dab_pipeline/transformations/**
+# schema: bronze
+# continuous: false
+# development: false
+# photon: true
+# channel: CURRENT
+# catalog: dev
+# serverless: true
+# root_path: ../../src/dab_pipeline
+# parent_path: /Workspace/Users/sumitkumargore77@gmail.com
+# path: /Workspace/Users/sumitkumargore77@gmail.com/dab_pipeline
+# testing:
+#   sources:
+#     - glob:
+#         include: /Workspace/Users/sumitkumargore77@gmail.com/New Pipeline 2026-12-15
+#           15:17/tests/**
+
+
+resources:
+  pipelines:
+    pipeline_dab_pipeline:
+      name: dab_pipeline
+      libraries:
+        - glob:
+            include: ../../src/dab_pipeline/transformations/**
+      schema: bronze
+      continuous: false
+      development: false
+      photon: true
+      channel: CURRENT
+      catalog: dev
+      serverless: true
+      root_path: ../../src/dab_pipeline
